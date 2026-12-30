@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio de Nouhaila LAATARI, étudiante en Master 2 en ingénierie des systèmes de télécommunications. Réseaux IP, radio 4G/5G, transmission numérique et data.">
+<meta name="color-scheme" content="dark light">
+<title>Nouhaila LAATARI | Réseaux, Télécommunications & IT</title>
+<style>
+:root{--bg:#090d18;--panel:#111827;--panel2:#151e33;--text:#f1f3fa;--muted:#a8b3ca;--accent:#a78bfa;--accent2:#57e0de;--line:#26334a;--shadow:0 18px 60px #0004;--header:rgba(9,13,24,.9)}
+html[data-theme="light"]{--bg:#f4f6fb;--panel:#fff;--panel2:#eef0f8;--text:#182034;--muted:#536078;--accent:#6940b9;--accent2:#087d86;--line:#d6dce9;--shadow:0 18px 60px #33415512;--header:rgba(244,246,251,.92)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.68}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent2);outline-offset:4px}
+.wrap{max-width:1180px;width:calc(100% - 64px);margin:auto}.top{position:sticky;top:0;z-index:50;background:var(--header);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:72px;gap:18px}.wordmark{font-size:21px;font-weight:800;letter-spacing:-.04em;white-space:nowrap}.wordmark em{color:var(--accent);font-style:normal}.navlinks{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--muted)}.navlinks a:hover,.navlinks a.active{color:var(--accent2)}.tools{display:flex;gap:8px;align-items:center}.tool,.menu-toggle{color:var(--text);border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 11px;font-weight:650;line-height:1.2}.menu-toggle{display:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:78vh;display:grid;align-items:center;border-bottom:1px solid var(--line)}.hero::before,.hero::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(100px);opacity:.22;pointer-events:none}.hero::before{width:440px;height:440px;background:#8656ec;right:-100px;top:10%}.hero::after{width:300px;height:300px;background:#0d9ca8;left:-180px;bottom:0}.hero-grid{display:grid;grid-template-columns:1.35fr .8fr;gap:64px;align-items:center;padding:80px 0}.availability{display:inline-flex;align-items:center;gap:9px;border:1px solid color-mix(in srgb,var(--accent2) 40%,transparent);background:color-mix(in srgb,var(--accent2) 9%,transparent);padding:7px 13px;border-radius:100px;font-size:13px;color:var(--accent2);font-weight:650}.dot{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 14px var(--accent2)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(44px,6.6vw,80px);line-height:1.04;letter-spacing:-.065em;margin:25px 0 16px}.name{display:block;color:var(--accent)}.specialty{font-size:clamp(18px,2vw,23px);font-weight:700;letter-spacing:-.02em;color:var(--accent2);margin-bottom:20px}.lead{max-width:680px;font-size:17px;color:var(--muted);margin-bottom:24px}.actions{display:flex; flex-wrap:wrap;gap:12px;align-items:center}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text);font-size:14px;font-weight:700;transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-3px);border-color:var(--accent2)}.btn.primary{background:var(--accent);color:#140e25;border-color:transparent}.btn.secondary{color:var(--accent2)}html[data-theme="light"] .btn.primary{color:white}.btn[hidden]{display:none}
+.profile-card{border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,var(--panel2),var(--panel));padding:28px;box-shadow:var(--shadow);position:relative;text-align:center}.portrait{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:1;max-width:300px;margin:0 auto 24px;background:radial-gradient(circle at 20% 10%,#5942a8,#202847 48%,#121c32);border:1px solid #a78bfa55;border-radius:20px}.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:1}.monogram{color:#e9e0ff;font-size:76px;font-weight:800;letter-spacing:-.1em;position:relative;z-index:0}.portrait::before,.portrait::after{content:"";position:absolute;border:1px solid #8ca5f455;border-radius:50%;width:135%;height:135%;transform:translate(22%,-25%)}.portrait::after{width:90%;height:90%;border-color:#57e0de55;transform:translate(-28%,30%)}.profile-card h2{font-size:23px;margin:0 0 3px;letter-spacing:-.04em}.profile-card p{font-size:14px;color:var(--muted);margin:0 0 14px}.tag{display:inline-flex;align-items:center;padding:5px 10px;border:1px solid var(--line);border-radius:7px;font-size:13px;line-height:1.35;color:var(--muted);background:var(--panel2);font-weight:550}
+.section{padding:84px 0}.section+.section{border-top:1px solid var(--line)}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:800;color:var(--accent2);margin:0 0 7px}.section h2{font-size:clamp(30px,4.4vw,44px);line-height:1.16;letter-spacing:-.05em;margin-bottom:14px}.intro{color:var(--muted);margin-bottom:30px;max-width:660px}.about-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}.card p{color:var(--muted);margin-bottom:0}.card p+p{margin-top:15px}.quick{display:grid;gap:18px}.quick>div{display:flex;gap:13px;align-items:flex-start}.quick-icon{display:grid;place-items:center;flex-shrink:0;border-radius:10px;width:39px;height:39px;background:var(--panel2);color:var(--accent2);font-size:21px}.quick small{display:block;color:var(--muted);line-height:1.35}.quick strong{display:block;margin-bottom:2px;line-height:1.35}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{display:flex;flex-direction:column;gap:13px;min-height:220px;transition:transform .2s,border-color .2s}.skill:hover,.project:hover{border-color:var(--accent);transform:translateY(-3px)}.skill-mark{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 13%,var(--panel2));color:var(--accent);font-size:15px;font-weight:750}.skill h3,.project h3{font-size:20px;line-height:1.35;letter-spacing:-.03em;margin:0}.tags{display:flex;flex-wrap:wrap;gap:7px}.skill .tags{margin-top:auto}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}.filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 13px;border-radius:100px;font-size:13px;font-weight:650}.filter[aria-pressed=true]{background:var(--accent);color:#100d1a;border-color:var(--accent)}html[data-theme="light"] .filter[aria-pressed=true]{color:white}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{overflow:hidden;transition:transform .2s,border-color .2s;padding:0;display:flex;flex-direction:column}.project[hidden]{display:none}.project-banner{height:170px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 80% 0%,#4d387c,#18253e 65%);color:#f3edff;font-weight:800}.project-banner img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;z-index:2}.project-banner::before{position:absolute;content:"";width:240px;height:240px;border:1px solid #a78bfa65;border-radius:50%;right:-35px;top:-75px}.project-banner::after{position:absolute;content:"";width:160px;height:160px;border:1px solid #57e0de65;border-radius:50%;left:-35px;bottom:-70px}.project-banner span{position:relative;z-index:1;font-size:33px;letter-spacing:-.04em}.project[data-kind="network"] .project-banner{background:linear-gradient(135deg,#113956,#1a2548)}.project[data-kind="signal"] .project-banner{background:linear-gradient(135deg,#172449,#462b6c)}.project[data-kind="data"] .project-banner{background:linear-gradient(135deg,#144148,#282347)}.project-body{padding:26px;flex:1;display:flex;flex-direction:column;gap:13px}.project-body h3,.project-body p{margin:0}.category{font-size:12px;color:var(--accent2);font-weight:800;text-transform:uppercase;letter-spacing:.09em}.project-body details{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}.project-body summary{color:var(--accent);cursor:pointer;font-weight:700;font-size:14px}.project-body details p,.project-body details li{font-size:14px;color:var(--muted)}.project-body details ul{margin:10px 0 0;padding-left:18px}
+.timeline{display:grid;gap:18px}.timeitem{display:grid;grid-template-columns:160px 1fr;gap:28px;position:relative}.timeitem .date{color:var(--accent2);font-weight:700;font-size:14px;padding-top:20px;text-align:right}.timebody{position:relative}.timebody::before{content:"";position:absolute;left:-14px;top:28px;width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px var(--bg)}.timebody h3{font-size:21px;margin:0 0 6px;line-height:1.3}.company{font-weight:700;color:var(--accent)}.timebody ul{color:var(--muted);margin:12px 0 0;padding-left:20px}.education{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.education h3,.certs h3{font-size:18px;margin:9px 0 8px;line-height:1.35}.year{color:var(--accent2);font-size:13px;font-weight:700}.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.language-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.language-list .tag{padding:9px 14px}
+.contactbox{padding:48px 36px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(ellipse at 80% 0%,color-mix(in srgb,var(--accent) 16%,var(--panel)),var(--panel) 65%);max-width:100%;text-align:center}.contactbox h2{margin-bottom:16px}.contactbox p{color:var(--muted);max-width:680px;margin:0 auto 24px}.contactbox .actions{justify-content:center}.contactbox .contact-note{font-size:14px;margin:15px auto 0}.footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:1000px){.navlinks{gap:11px;font-size:12px}.hero-grid{gap:32px}.skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.wrap{width:calc(100% - 34px)}.nav{min-height:63px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;left:0;right:0;top:63px;background:var(--panel);padding:18px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;font-size:15px;gap:14px}.navlinks.open{display:flex}.hero-grid{grid-template-columns:1fr;padding:50px 0;gap:27px}.hero{min-height:unset}.hero h1{margin-top:18px}.profile-card{max-width:370px;margin:auto;width:100%;padding:18px}.portrait{max-width:235px}.section{padding:58px 0}.about-grid,.projects,.education,.certs{grid-template-columns:1fr}.skills{grid-template-columns:1fr}.skill{min-height:unset}.timeitem{grid-template-columns:1fr;gap:4px}.timeitem .date{text-align:left;padding:0}.timebody::before{display:none}.contactbox{padding:32px 20px}.project-banner{height:150px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="nav wrap">
+    <a class="wordmark" href="#accueil">Nouhaila<em>Laatari.</em></a>
+    <nav class="navlinks" id="navlinks" aria-label="Navigation principale">
+      <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+      <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
+      <a href="#projets" data-fr="Projets" data-en="Projects">Projets</a>
+      <a href="#experience" data-fr="Expériences" data-en="Experience">Expériences</a>
+      <a href="#formation" data-fr="Formation" data-en="Education">Formation</a>
+      <a href="#certifications" data-fr="Certifications" data-en="Certificates">Certifications</a>
+      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" id="language" type="button" aria-label="Change language">EN</button>
+      <button class="tool" id="theme" type="button" aria-label="Change color theme" title="Changer le thème">☀</button>
+      <button class="menu-toggle" id="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" id="accueil">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="availability"><span class="dot"></span><span data-fr="Stage PFE · 6 mois · Février 2027" data-en="Final-year internship · 6 months · February 2027">Stage PFE · 6 mois · Février 2027</span></div>
+        <h1><span data-fr="Bonjour, je suis" data-en="Hello, I'm">Bonjour, je suis</span><span class="name">Nouhaila LAATARI</span></h1>
+        <p class="specialty" data-fr="Réseaux IP · Télécommunications · IT & Data" data-en="IP Networks · Telecommunications · IT & Data">Réseaux IP · Télécommunications · IT & Data</p>
+        <p class="lead" data-fr="Étudiante en Master 2 en Ingénierie des Systèmes de Télécommunications à l’Université Ibn Tofail de Kénitra. Je m’intéresse aux réseaux informatiques, à la planification radio, à la transmission numérique et à l’analyse de données." data-en="Second-year master's student in Telecommunications Systems Engineering at Ibn Tofail University, Kenitra. My interests include computer networks, radio planning, digital transmission and data analysis.">Étudiante en Master 2 en Ingénierie des Systèmes de Télécommunications à l’Université Ibn Tofail de Kénitra. Je m’intéresse aux réseaux informatiques, à la planification radio, à la transmission numérique et à l’analyse de données.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projets" data-fr="Découvrir mes projets ↗" data-en="Explore my projects ↗">Découvrir mes projets ↗</a>
+          <a class="btn cv-link" href="CV.pdf" target="_blank" rel="noopener" hidden data-fr="Consulter mon CV" data-en="View my CV">Consulter mon CV</a>
+          <a class="btn linkedin-link" target="_blank" rel="noopener" hidden>LinkedIn ↗</a>
+          <a class="btn secondary" href="#contact" data-fr="Me contacter" data-en="Get in touch">Me contacter</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="portrait"><span class="monogram" aria-hidden="true">NL</span><img src="photo.jpg" alt="Portrait professionnel de Nouhaila LAATARI" onerror="this.remove()"></div>
+        <h2>Nouhaila LAATARI</h2>
+        <p data-fr="Master 2 · Université Ibn Tofail" data-en="Master's student · Ibn Tofail University">Master 2 · Université Ibn Tofail</p>
+        <span class="tag" data-fr="Réseaux & Télécommunications" data-en="Networks & Telecommunications">Réseaux & Télécommunications</span>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="apropos">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Présentation" data-en="About me">Présentation</p>
+      <h2 data-fr="Mon parcours" data-en="My background">Mon parcours</h2>
+      <div class="about-grid">
+        <article class="card">
+          <p data-fr="Mon parcours en réseaux informatiques et télécommunications m’a permis de développer des bases techniques en infrastructures IP, réseaux mobiles, traitement du signal et programmation. J’ai également découvert la transmission satellite durant mon stage chez SOREAD 2M et le machine learning pendant un stage à distance chez CodSoft." data-en="My studies in computer networks and telecommunications have helped me develop skills in IP infrastructure, mobile networks, signal processing and programming. I also explored satellite transmission during my internship at SOREAD 2M and machine learning during a remote internship at CodSoft.">Mon parcours en réseaux informatiques et télécommunications m’a permis de développer des bases techniques en infrastructures IP, réseaux mobiles, traitement du signal et programmation. J’ai également découvert la transmission satellite durant mon stage chez SOREAD 2M et le machine learning pendant un stage à distance chez CodSoft.</p>
+          <p data-fr="Je recherche un stage de fin d’études de six mois à partir de février 2027 pour approfondir mes compétences et contribuer à des projets techniques en réseaux, télécommunications, IT ou data." data-en="I am looking for a six-month final-year internship starting in February 2027 to develop my skills further and contribute to technical projects in networks, telecommunications, IT or data.">Je recherche un stage de fin d’études de six mois à partir de février 2027 pour approfondir mes compétences et contribuer à des projets techniques en réseaux, télécommunications, IT ou data.</p>
+        </article>
+        <aside class="card quick">
+          <div><span class="quick-icon">⌖</span><div><strong>Casablanca, Maroc</strong><small data-fr="Localisation" data-en="Location">Localisation</small></div></div>
+          <div><span class="quick-icon">◈</span><div><strong data-fr="Master 2 · 2025–2027" data-en="Master's degree · 2025–2027">Master 2 · 2025–2027</strong><small>Université Ibn Tofail, Kénitra</small></div></div>
+          <div><span class="quick-icon">↗</span><div><strong data-fr="PFE de 6 mois" data-en="6-month internship">PFE de 6 mois</strong><small data-fr="Février 2027" data-en="February 2027">Février 2027</small></div></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="competences">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Expertise technique" data-en="Technical skills">Expertise technique</p>
+      <h2 data-fr="Mes compétences" data-en="My skills">Mes compétences</h2>
+      <p class="intro" data-fr="Technologies et outils étudiés aux cours, en stage et dans mes projets académiques." data-en="Technologies and tools studied in classes, internships and academic projects.">Technologies et outils étudiés aux cours, en stage et dans mes projets académiques.</p>
+      <div class="skills">
+        <article class="card skill"><div class="skill-mark">IP</div><h3 data-fr="Réseaux informatiques" data-en="Computer networks">Réseaux informatiques</h3><p data-fr="Segmentation, adressage, routage et services réseau." data-en="Segmentation, addressing, routing and network services.">Segmentation, adressage, routage et services réseau.</p><div class="tags"><span class="tag">TCP/IP</span><span class="tag">VLAN</span><span class="tag">Inter-VLAN</span><span class="tag">DHCP</span><span class="tag">DNS</span><span class="tag">NAT</span><span class="tag">Packet Tracer</span></div></article>
+        <article class="card skill"><div class="skill-mark">RF</div><h3 data-fr="Réseaux mobiles & radio" data-en="Mobile networks & radio">Réseaux mobiles & radio</h3><p data-fr="Dimensionnement et analyse de la couverture radio." data-en="Radio network dimensioning and coverage analysis.">Dimensionnement et analyse de la couverture radio.</p><div class="tags"><span class="tag">Atoll</span><span class="tag">LTE / 4G</span><span class="tag">5G</span><span class="tag">RSRP</span><span class="tag">C/(I+N)</span><span class="tag">eNodeB</span></div></article>
+        <article class="card skill"><div class="skill-mark">DVB</div><h3 data-fr="Transmission numérique" data-en="Digital transmission">Transmission numérique</h3><p data-fr="Chaînes numériques, modulation et diffusion satellite." data-en="Digital chains, modulation and satellite broadcasting.">Chaînes numériques, modulation et diffusion satellite.</p><div class="tags"><span class="tag">DVB-S/S2</span><span class="tag">MPEG-TS</span><span class="tag">ASI</span><span class="tag">QAM</span><span class="tag">BPSK</span><span class="tag">BER/SNR</span></div></article>
+        <article class="card skill"><div class="skill-mark">&lt;/&gt;</div><h3 data-fr="Programmation" data-en="Programming">Programmation</h3><p data-fr="Développement, calcul scientifique et exploitation de données." data-en="Development, scientific computing and data processing.">Développement, calcul scientifique et exploitation de données.</p><div class="tags"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">MATLAB</span><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">SQL Server</span></div></article>
+        <article class="card skill"><div class="skill-mark">ML</div><h3 data-fr="Data & Machine Learning" data-en="Data & machine learning">Data & Machine Learning</h3><p data-fr="Analyse, régression, classification et segmentation." data-en="Analysis, regression, classification and segmentation.">Analyse, régression, classification et segmentation.</p><div class="tags"><span class="tag">NumPy</span><span class="tag">pandas</span><span class="tag">scikit-learn</span><span class="tag">Python</span></div></article>
+        <article class="card skill"><div class="skill-mark">FFT</div><h3 data-fr="Traitement du signal" data-en="Signal processing">Traitement du signal</h3><p data-fr="Simulation et étude des signaux et systèmes." data-en="Signal and system simulation and analysis.">Simulation et étude des signaux et systèmes.</p><div class="tags"><span class="tag">MATLAB/Simulink</span><span class="tag">FFT</span><span class="tag">Proteus ISIS</span><span class="tag">ADS</span><span class="tag">LTspice</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projets">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Réalisations" data-en="Selected work">Réalisations</p>
+      <h2 data-fr="Mes projets techniques" data-en="Technical projects">Mes projets techniques</h2>
+      <p class="intro" data-fr="Une sélection de mes projets de réseaux, télécommunications et data. Ouvrez les détails pour découvrir la démarche et les technologies utilisées." data-en="A selection of my projects in networking, telecommunications and data. Open the project details to explore the approach and technologies.">Une sélection de mes projets de réseaux, télécommunications et data. Ouvrez les détails pour découvrir la démarche et les technologies utilisées.</p>
+      <div class="filters" aria-label="Filtrer les projets">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true" data-fr="Tous" data-en="All">Tous</button>
+        <button class="filter" type="button" data-filter="radio" aria-pressed="false" data-fr="Radio" data-en="Radio">Radio</button>
+        <button class="filter" type="button" data-filter="network" aria-pressed="false" data-fr="Réseaux" data-en="Networks">Réseaux</button>
+        <button class="filter" type="button" data-filter="signal" aria-pressed="false" data-fr="Transmission" data-en="Transmission">Transmission</button>
+        <button class="filter" type="button" data-filter="data" aria-pressed="false">Data & ML</button>
+      </div>
+      <div class="projects">
+        <article class="card project" data-kind="radio">
+          <div class="project-banner"><span>4G / 5G</span><img src="projet-atoll.jpg" alt="Capture du projet Atoll" loading="lazy" onerror="this.remove()"></div>
+          <div class="project-body"><span class="category" data-fr="Planification radio" data-en="Radio planning">Planification radio</span><h3 data-fr="Planification et optimisation d’un réseau mobile 4G/5G" data-en="4G/5G mobile network planning and optimisation">Planification et optimisation d’un réseau mobile 4G/5G</h3><p data-fr="Étude de la couverture et des interférences d’un réseau LTE à l’aide d’Atoll." data-en="Study of LTE network coverage and interference using Atoll.">Étude de la couverture et des interférences d’un réseau LTE à l’aide d’Atoll.</p><div class="tags"><span class="tag">Atoll</span><span class="tag">LTE</span><span class="tag">RSRP</span><span class="tag">C/(I+N)</span></div><details><summary data-fr="Voir les détails" data-en="View project details">Voir les détails</summary><ul><li data-fr="Dimensionnement du réseau à partir de cartes." data-en="Network dimensioning using maps.">Dimensionnement du réseau à partir de cartes.</li><li data-fr="Configuration des eNodeB, secteurs, azimuts et fréquences." data-en="Configuration of eNodeBs, sectors, azimuths and frequencies.">Configuration des eNodeB, secteurs, azimuts et fréquences.</li><li data-fr="Analyse des indicateurs RSRP et C/(I+N), et étude de l’évolution vers la 5G." data-en="Analysis of RSRP and C/(I+N), and study of the transition to 5G.">Analyse des indicateurs RSRP et C/(I+N), et étude de l’évolution vers la 5G.</li></ul></details></div>
+        </article>
+        <article class="card project" data-kind="network">
+          <div class="project-banner"><span>VLAN · IP</span><img src="projet-vlan.jpg" alt="Topologie Cisco Packet Tracer du projet" loading="lazy" onerror="this.remove()"></div>
+          <div class="project-body"><span class="category" data-fr="Infrastructure IP" data-en="IP infrastructure">Infrastructure IP</span><h3 data-fr="Simulation d’une infrastructure VLAN & routage" data-en="VLAN and routing network simulation">Simulation d’une infrastructure VLAN & routage</h3><p data-fr="Configuration d’une architecture réseau segmentée sous Cisco Packet Tracer." data-en="Configuration of a segmented network architecture using Cisco Packet Tracer.">Configuration d’une architecture réseau segmentée sous Cisco Packet Tracer.</p><div class="tags"><span class="tag">Packet Tracer</span><span class="tag">VLAN</span><span class="tag">DHCP</span><span class="tag">NAT</span></div><details><summary data-fr="Voir les détails" data-en="View project details">Voir les détails</summary><ul><li data-fr="Adressage IP et configuration de VLAN." data-en="IP addressing and VLAN configuration.">Adressage IP et configuration de VLAN.</li><li data-fr="Configuration du routage inter-VLAN." data-en="Inter-VLAN routing configuration.">Configuration du routage inter-VLAN.</li><li data-fr="Mise en pratique des services DHCP, DNS et NAT." data-en="Practice with DHCP, DNS and NAT services.">Mise en pratique des services DHCP, DNS et NAT.</li></ul></details></div>
+        </article>
+        <article class="card project" data-kind="signal">
+          <div class="project-banner"><span>MATLAB</span><img src="projet-matlab.jpg" alt="Résultats de simulation MATLAB" loading="lazy" onerror="this.remove()"></div>
+          <div class="project-body"><span class="category" data-fr="Télécommunications numériques" data-en="Digital telecommunications">Télécommunications numériques</span><h3 data-fr="Simulation d’une chaîne de transmission numérique" data-en="Simulation of a digital transmission chain">Simulation d’une chaîne de transmission numérique</h3><p data-fr="Étude des principales étapes du traitement et de la transmission d’un signal numérique." data-en="Study of the main stages of processing and transmission of a digital signal.">Étude des principales étapes du traitement et de la transmission d’un signal numérique.</p><div class="tags"><span class="tag">MATLAB</span><span class="tag" data-fr="Codage" data-en="Coding">Codage</span><span class="tag" data-fr="Multiplexage" data-en="Multiplexing">Multiplexage</span><span class="tag">Modulation</span></div><details><summary data-fr="Voir les détails" data-en="View project details">Voir les détails</summary><ul><li data-fr="Étude de la transmission et du traitement du signal numérique." data-en="Study of digital signal transmission and processing.">Étude de la transmission et du traitement du signal numérique.</li><li data-fr="Mise en œuvre du codage, du multiplexage et de la modulation." data-en="Implementation of coding, multiplexing and modulation.">Mise en œuvre du codage, du multiplexage et de la modulation.</li><li data-fr="Simulation des étapes sous MATLAB." data-en="Simulation of stages in MATLAB.">Simulation des étapes sous MATLAB.</li></ul></details></div>
+        </article>
+        <article class="card project" data-kind="data">
+          <div class="project-banner"><span>R² = 96,3 %</span><img src="projet-ml.jpg" alt="Résultats du projet de régression linéaire" loading="lazy" onerror="this.remove()"></div>
+          <div class="project-body"><span class="category">Machine Learning</span><h3 data-fr="Modélisation d’un mécanisme bielle-manivelle" data-en="Modeling a slider-crank mechanism">Modélisation d’un mécanisme bielle-manivelle</h3><p data-fr="Application d’une régression linéaire à un problème de modélisation mécanique." data-en="Application of linear regression to a mechanical modeling problem.">Application d’une régression linéaire à un problème de modélisation mécanique.</p><div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">scikit-learn</span></div><details><summary data-fr="Voir les détails" data-en="View project details">Voir les détails</summary><ul><li data-fr="Utilisation d’un modèle de régression linéaire." data-en="Use of a linear regression model.">Utilisation d’un modèle de régression linéaire.</li><li data-fr="Évaluation du modèle avec le coefficient de détermination R²." data-en="Evaluation of the model using the coefficient of determination R².">Évaluation du modèle avec le coefficient de détermination R².</li><li data-fr="Résultat déclaré : R² de 96,3 % (0,963)." data-en="Reported result: R² of 96.3% (0.963).">Résultat déclaré : R² de 96,3 % (0,963).</li></ul></details></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Parcours professionnel" data-en="Career">Parcours professionnel</p>
+      <h2 data-fr="Expériences professionnelles" data-en="Professional experience">Expériences professionnelles</h2>
+      <div class="timeline">
+        <article class="timeitem"><div class="date" data-fr="Avril – juin 2025" data-en="April – June 2025">Avril – juin 2025</div><div class="card timebody"><h3 data-fr="Stage PFE Licence — Transmission satellite" data-en="Bachelor's final-year internship — Satellite transmission">Stage PFE Licence — Transmission satellite</h3><span class="company">SOREAD 2M</span><ul><li data-fr="Étude et modélisation d’une architecture DTH pour la diffusion de chaînes sportives HD." data-en="Study and modeling of a DTH architecture for HD sports channel broadcasting.">Étude et modélisation d’une architecture DTH pour la diffusion de chaînes sportives HD.</li><li data-fr="Simulation d’une chaîne DVB-S/S2 sous Python : modulation, codage et multiplexage." data-en="Simulation of a DVB-S/S2 chain in Python: modulation, coding and multiplexing.">Simulation d’une chaîne DVB-S/S2 sous Python : modulation, codage et multiplexage.</li><li data-fr="Étude des flux MPEG-TS/ASI et de la préparation du signal avec un modulateur E3S." data-en="Study of MPEG-TS/ASI streams and signal preparation using an E3S modulator.">Étude des flux MPEG-TS/ASI et de la préparation du signal avec un modulateur E3S.</li></ul></div></article>
+        <article class="timeitem"><div class="date" data-fr="Août – nov. 2024" data-en="Aug. – Nov. 2024">Août – nov. 2024</div><div class="card timebody"><h3 data-fr="Stage Data Science à distance" data-en="Remote data science internship">Stage Data Science à distance</h3><span class="company">CodSoft</span><ul><li data-fr="Développement de modèles de machine learning pour la détection de transactions bancaires suspectes." data-en="Development of machine learning models for suspicious bank transaction detection.">Développement de modèles de machine learning pour la détection de transactions bancaires suspectes.</li><li data-fr="Segmentation d’utilisateurs et étude de modèles de prédiction." data-en="User segmentation and study of predictive models.">Segmentation d’utilisateurs et étude de modèles de prédiction.</li></ul></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="formation">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Études" data-en="Education">Études</p>
+      <h2 data-fr="Formation académique" data-en="Academic education">Formation académique</h2>
+      <div class="education">
+        <article class="card"><span class="year">2025 – 2027</span><h3 data-fr="Master en Ingénierie des Systèmes de Télécommunications" data-en="Master’s in Telecommunications Systems Engineering">Master en Ingénierie des Systèmes de Télécommunications</h3><p data-fr="Faculté des Sciences, Université Ibn Tofail · Kénitra" data-en="Faculty of Sciences, Ibn Tofail University · Kenitra">Faculté des Sciences, Université Ibn Tofail · Kénitra</p></article>
+        <article class="card"><span class="year">2024 – 2025</span><h3 data-fr="Licence en Génie des Réseaux Informatiques et Télécommunications" data-en="Bachelor’s in Computer Networks and Telecommunications Engineering">Licence en Génie des Réseaux Informatiques et Télécommunications</h3><p data-fr="Faculté des Sciences et Techniques · Mohammedia" data-en="Faculty of Sciences and Technology · Mohammedia">Faculté des Sciences et Techniques · Mohammedia</p></article>
+        <article class="card"><span class="year">2019 – 2020</span><h3 data-fr="Baccalauréat — Sciences physiques" data-en="Baccalaureate — Physical sciences">Baccalauréat — Sciences physiques</h3><p data-fr="Lycée Mohammed 6 · Casablanca" data-en="Mohammed 6 High School · Casablanca">Lycée Mohammed 6 · Casablanca</p></article>
+      </div>
+      <div class="language-list"><span class="tag" data-fr="Arabe · langue maternelle" data-en="Arabic · native language">Arabe · langue maternelle</span><span class="tag" data-fr="Français · avancé" data-en="French · advanced">Français · avancé</span><span class="tag" data-fr="Anglais · intermédiaire" data-en="English · intermediate">Anglais · intermédiaire</span></div>
+    </div>
+  </section>
+  <section class="section" id="certifications">
+    <div class="wrap">
+      <p class="eyebrow" data-fr="Apprentissage continu" data-en="Continuous learning">Apprentissage continu</p>
+      <h2 data-fr="Certifications & formations" data-en="Certificates & training">Certifications & formations</h2>
+      <div class="certs">
+        <article class="card"><span class="category">Cisco Networking Academy</span><h3>Networking Basics</h3><p data-fr="Fondements des réseaux, adressage IP et protocoles." data-en="Networking fundamentals, IP addressing and protocols.">Fondements des réseaux, adressage IP et protocoles.</p></article>
+        <article class="card"><span class="category">LionsGeek / 2M</span><h3 data-fr="Digital Marketing & Création de contenu audiovisuel" data-en="Digital Marketing & Audiovisual Content Creation">Digital Marketing & Création de contenu audiovisuel</h3><p data-fr="Communication digitale et production audiovisuelle." data-en="Digital communication and audiovisual production.">Communication digitale et production audiovisuelle.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contactbox">
+        <p class="eyebrow">Contact</p>
+        <h2 data-fr="Échangeons sur votre prochain projet" data-en="Let’s discuss your next project">Échangeons sur votre prochain projet</h2>
+        <p data-fr="Je suis disponible pour un stage PFE de six mois à partir de février 2027 dans les domaines des réseaux, des télécommunications, de l’IT et de la data." data-en="I am available for a six-month final-year internship starting in February 2027 in networking, telecommunications, IT and data.">Je suis disponible pour un stage PFE de six mois à partir de février 2027 dans les domaines des réseaux, des télécommunications, de l’IT et de la data.</p>
+        <div class="actions">
+          <a class="btn primary email-link" hidden data-fr="Envoyer un e-mail" data-en="Send an email">Envoyer un e-mail</a>
+          <a class="btn linkedin-link" hidden target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn cv-link" href="CV.pdf" hidden target="_blank" rel="noopener" data-fr="Consulter mon CV" data-en="View my CV">Consulter mon CV</a>
+          <a class="btn" href="#accueil" data-fr="Retour en haut ↑" data-en="Back to top ↑">Retour en haut ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap">© <span id="year">2026</span> Nouhaila LAATARI · <span data-fr="Portfolio professionnel" data-en="Professional portfolio">Portfolio professionnel</span></div></footer>
+<script>
+// PERSONNALISATION : ajoute uniquement les coordonnées que tu souhaites rendre publiques.
+// Le fichier CV.pdf et les images doivent être placés dans le même dossier que index.html.
+const PROFILE = {
+  email: "",
+  linkedin: "",
+  cv: "CV.pdf"
+};
+
+document.getElementById("year").textContent = new Date().getFullYear();
+const root = document.documentElement, themeBtn = document.getElementById("theme"),
+  langBtn = document.getElementById("language"), menu = document.getElementById("menu"),
+  nav = document.getElementById("navlinks");
+function getPref(key, fallback){try{return localStorage.getItem(key)||fallback;}catch{return fallback;}}
+function setPref(key,val){try{localStorage.setItem(key,val);}catch{}}
+function setTheme(t){root.dataset.theme=t;themeBtn.textContent=t==="dark"?"☀":"☾";themeBtn.setAttribute("aria-pressed",String(t==="light"));setPref("nl-theme",t);}
+setTheme(getPref("nl-theme","dark"));
+themeBtn.addEventListener("click",()=>setTheme(root.dataset.theme==="dark"?"light":"dark"));
+function setLanguage(l){
+  root.lang=l;
+  document.querySelectorAll("[data-fr][data-en]").forEach(el=>el.textContent=el.dataset[l]);
+  langBtn.textContent=l==="fr"?"EN":"FR";
+  langBtn.setAttribute("aria-label",l==="fr"?"Switch to English":"Passer au français");
+  setPref("nl-lang",l);
+}
+setLanguage(getPref("nl-lang","fr")==="en"?"en":"fr");
+langBtn.addEventListener("click",()=>setLanguage(root.lang==="fr"?"en":"fr"));
+menu.addEventListener("click",()=>{
+  const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));
+});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+  nav.classList.remove("open");menu.setAttribute("aria-expanded","false");
+}));
+const filters=document.querySelectorAll(".filter"),projects=document.querySelectorAll(".project");
+filters.forEach(btn=>btn.addEventListener("click",()=>{
+  filters.forEach(f=>f.setAttribute("aria-pressed",String(f===btn)));
+  projects.forEach(p=>p.hidden=btn.dataset.filter!=="all"&&p.dataset.kind!==btn.dataset.filter);
+}));
+if("IntersectionObserver" in window){
+  const links=[...nav.querySelectorAll("a")];
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("active",a.hash==="#"+e.target.id));}});
+  },{rootMargin:"-18% 0px -62% 0px"});
+  document.querySelectorAll("main section[id]").forEach(s=>observer.observe(s));
+}
+if(PROFILE.email){
+  document.querySelectorAll(".email-link").forEach(a=>{a.href="mailto:"+PROFILE.email;a.hidden=false;});
+}
+if(PROFILE.linkedin && /^https:\/\//.test(PROFILE.linkedin)){
+  document.querySelectorAll(".linkedin-link").forEach(a=>{a.href=PROFILE.linkedin;a.hidden=false;});
+}
+if(PROFILE.cv){
+  fetch(PROFILE.cv,{method:"HEAD"}).then(r=>{
+    if(r.ok&&r.headers.get("content-type")?.includes("pdf")) document.querySelectorAll(".cv-link").forEach(a=>{a.href=PROFILE.cv;a.hidden=false;});
+  }).catch(()=>{});
+}
+</script>
+</body>
+</html>
