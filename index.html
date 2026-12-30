@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Portfolio de Nouhaila LAATARI, étudiante en Master 2 en ingénierie des systèmes de télécommunications. Réseaux IP, radio 4G/5G, transmission numérique et data.">
+<meta name="description" content="Portfolio de Nouhaila LAATARI, étudiante en 2ᵉ année de Master en ingénierie des systèmes de télécommunications. Réseaux, radio 4G/5G, transmission numérique et data.">
 <meta name="color-scheme" content="dark light">
 <title>Nouhaila LAATARI | Réseaux, Télécommunications & IT</title>
 <style>
@@ -22,13 +22,20 @@ html[data-theme="light"]{--bg:#f4f6fb;--panel:#fff;--panel2:#eef0f8;--text:#1820
 @media(max-width:1000px){.navlinks{gap:11px;font-size:12px}.hero-grid{gap:32px}.skills{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.wrap{width:calc(100% - 34px)}.nav{min-height:63px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;left:0;right:0;top:63px;background:var(--panel);padding:18px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;font-size:15px;gap:14px}.navlinks.open{display:flex}.hero-grid{grid-template-columns:1fr;padding:50px 0;gap:27px}.hero{min-height:unset}.hero h1{margin-top:18px}.profile-card{max-width:370px;margin:auto;width:100%;padding:18px}.portrait{max-width:235px}.section{padding:58px 0}.about-grid,.projects,.education,.certs{grid-template-columns:1fr}.skills{grid-template-columns:1fr}.skill{min-height:unset}.timeitem{grid-template-columns:1fr;gap:4px}.timeitem .date{text-align:left;padding:0}.timebody::before{display:none}.contactbox{padding:32px 20px}.project-banner{height:150px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-  .portrait {
-    aspect-ratio: 4 / 5;
+.portrait:has(img) {
+    aspect-ratio: auto;
+    display: block;
+}
+
+.portrait:has(img) .monogram {
+    display: none;
 }
 
 .portrait img {
-    object-fit: cover;
-    object-position: center top;
+    position: relative;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
 }
 </style>
 </head>
@@ -59,7 +66,7 @@ html[data-theme="light"]{--bg:#f4f6fb;--panel:#fff;--panel2:#eef0f8;--text:#1820
       <div>
         <div class="availability"><span class="dot"></span><span data-fr="Stage PFE · 6 mois · Février 2027" data-en="Final-year internship · 6 months · February 2027">Stage PFE · 6 mois · Février 2027</span></div>
         <h1><span data-fr="Bonjour, je suis" data-en="Hello, I'm">Bonjour, je suis</span><span class="name">Nouhaila LAATARI</span></h1>
-        <p class="specialty" data-fr="Réseaux IP · Télécommunications · IT & Data" data-en="IP Networks · Telecommunications · IT & Data">Réseaux IP · Télécommunications · IT & Data</p>
+        <p class="specialty" data-fr="Réseaux · Télécommunications · IT & Data" data-en="Networks · Telecommunications · IT & Data">Réseaux · Télécommunications · IT & Data</p>
         <p class="lead" data-fr="Étudiante en Master 2 en Ingénierie des Systèmes de Télécommunications à l’Université Ibn Tofail de Kénitra. Je m’intéresse aux réseaux informatiques, à la planification radio, à la transmission numérique et à l’analyse de données." data-en="Second-year master's student in Telecommunications Systems Engineering at Ibn Tofail University, Kenitra. My interests include computer networks, radio planning, digital transmission and data analysis.">Étudiante en Master 2 en Ingénierie des Systèmes de Télécommunications à l’Université Ibn Tofail de Kénitra. Je m’intéresse aux réseaux informatiques, à la planification radio, à la transmission numérique et à l’analyse de données.</p>
         <div class="actions">
           <a class="btn primary" href="#projets" data-fr="Découvrir mes projets ↗" data-en="Explore my projects ↗">Découvrir mes projets ↗</a>
